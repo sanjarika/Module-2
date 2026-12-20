@@ -12,8 +12,18 @@ To write a Python program that defines a function which accepts two values and r
 
 ## 🧾 Program
 
-Add code Here
+```
+    modulo_value = a % b
+    return modulo_value
+
+a = int(input())
+b = int(input())
+
+print("modulo is", result(a, b))
+```
 
 ## Output
+<img width="642" height="333" alt="image" src="https://github.com/user-attachments/assets/a244abc6-e987-4aa6-abc1-7363eb5a18d5" />
 
 ## Result
+The program executed successfully.
